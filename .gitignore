@@ -1,0 +1,13 @@
+# the runs from Zenodo
+/files/
+/runs.tar.gz
+# what the software makes or downloads
+/software/.venv/
+/software/.compiled/
+/software/models/
+/software/raw/
+/software/data/
+/software/runs/
+/software/cases/
+/software/checks/
+__pycache__/

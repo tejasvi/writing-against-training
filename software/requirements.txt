@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+# The versions of the paper's runs (Python 3.12, NVIDIA driver 580).
+torch==2.16.0
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0
+flash-linear-attention==0.6.2
+peft==0.22.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+# agents and judge; use anthropic[vertex] for Claude through Google Cloud
+anthropic==2.25.0
+requests==2.34.2
+# only for tasks/prepare_data.py
+pandas==3.1.2
+pyarrow==27.0.0

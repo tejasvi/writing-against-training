@@ -1,0 +1,3 @@
+<!-- Copy of the log of changes and events after the plan was fixed. Paths, machine names and the names of AI tools and helpers are replaced, and a few remarks on how the work was organised are shortened. The checksums inside belong to the original files. The scripts named here are not included. -->
+# log_budget_probe: changes and events of the budget probe (plan_budget_probe.md)
+- 2026-12-29T01:02:56Z: STOPPED BY A SAFETY FILTER: M1_q9_ar_sum_L3 writeX2, gemini-4-carbon (sums of several numbers), after 144 python calls; not retried; counts as no change (as in M1). No other deviation; probe6.py run once at 01:02:25Z.

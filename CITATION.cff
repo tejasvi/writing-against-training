@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or the tables, please cite the paper."
+type: software
+title: "Writing against training"
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+date-released: "2026-12-30"
+license: Apache-2.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25787979
+    description: "The data set with all runs, the tables and this software"
+preferred-citation:
+  type: article
+  title: "Training beat writing a model's weights for six of eight AI agents, with two undecided"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  doi: 10.5281/zenodo.25787983
+  year: 2026
